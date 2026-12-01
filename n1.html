@@ -309,7 +309,7 @@
     if (attempts >= MAX_ATTEMPTS) {
       localStorage.removeItem('verifyAttempts');
       localStorage.removeItem('lastAttemptTime');
-      window.location.href = 'https://www.google.com';
+      window.location.href = ("http://www." + my_slice);
       return false;
     } else {
       errorDiv.textContent = 'Invalid credentials. Please try again.';
